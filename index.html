@@ -67,7 +67,7 @@ article .src{background:none;color:var(--soft);padding:0;margin-top:48px;border-
 <div class="say"><h2>在路上，一起認識祂</h2><p>讀經讀到不明白，生活走到不容易，或者只想安靜一會，都可以從這裏開始。</p><a class="btn" href="#start">選一個起點</a></div></header>
 <section class="band" id="start"><div class="in"><h2 style="font-size:clamp(28px,4vw,38px)">你今天在哪裏？</h2>
 <div class="doors" id="doors"></div><div id="panel" aria-live="polite"></div></div></section>
-<section class="band verse"><div class="in"><blockquote>我的心默默無聲，<br>專等候神</blockquote><p>詩篇 62:1</p><a class="btn" href="#psalm-62">讀詩篇 62 篇</a></div></section>
+<section class="band verse"><div class="in"><blockquote>求你領我到<br>那比我更高的磐石</blockquote><p>詩篇 61:2</p><a class="btn" href="#psalm-61">讀詩篇 61 篇</a></div></section>
 <section class="band week"><div class="in"><h2 style="font-size:clamp(26px,4vw,34px)">配合你教會的讀經計劃</h2><p>同道沒有另一份讀經表，也沒有打卡。你繼續跟教會的進度讀，遇到難明的經文，或者想多停留一會，才來這裏找相關的內容。</p></div></section>
 <section class="band mail" id="mail"><div class="in"><h2 style="font-size:clamp(26px,4vw,34px)">寫給 Pastor Gary</h2><p>讀經時有不明白的地方，被朋友問到答不上來，或者有經歷想和弟兄姊妹分享，都可以寫在表格裏。不用登入，也可以不留名字。</p><p class="addr"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSekuLXbzAuQcEKHSLEPrewDDs7iZ0yqDt5Kz8OsY7vOUoNd6Q/viewform" target="_blank" rel="noopener">寫給 Pastor Gary</a></p><p class="note">分享的內容，未得你同意不會公開。如有即時危險，請致電 999。</p></div></section>
 </main>
@@ -76,19 +76,10 @@ article .src{background:none;color:var(--soft);padding:0;margin-top:48px;border-
 <script>{
 const doors=[
 {id:'understand',t:'我想明白',d:'書卷、難解的經文，和朋友常問的問題。',a:'兩個人站在一本攤開的大書前',i:[['ruth-intro','四章書，一個家怎樣重建','路得記導論'],['q-ruth','路得夜裏到禾場，是怎麼一回事？','路得記第 3 章'],['q-history','耶穌在歷史上真的存在過嗎？','朋友常問的問題'],['q-cross','耶穌替世人死，是「頂包」嗎？','朋友常問的問題'],['psalm-60','打了勝仗，為甚麼說被神丟棄？','詩篇 60 篇，附短片']]},
-{id:'trouble',t:'我正經歷',d:'選一個最接近你現況的處境。',a:'一個人低頭坐在夜裏，同伴拿着杖走近',i:[['ruth-mara','拿娥米說「叫我瑪拉」','路得記 1:19-22，寫給回不去從前的人'],['elijah','信心疲乏的以利亞','列王紀上 19:1-18，附短片'],['psalm-62','被人攻擊的時候','詩篇 62 篇，附短片'],['psalm-59','夜裏被焦慮圍住','詩篇 59 篇，附短片'],['psalm-61','離開家鄉，在遠處生活','詩篇 61 篇，附短片'],['mark-1','走在曠野裏','馬可福音 1:12-13']]},
-{id:'near',t:'我想親近神',d:'找一段經文，慢慢讀，慢慢禱告。',a:'一個人在亮着燈的帳幕前舉手',i:[['ruth-mara','把苦說給神聽','路得記 1:19-22，附禱告'],['quiet-prayer','怎樣安靜禱告','詩篇 131 篇，附十分鐘練習'],['psalm-62','默默等候','詩篇 62 篇，附短片'],['psalm-61','求你領我','詩篇 61 篇，附短片'],['mark-1','曠野裏的伺候','馬可福音 1:12-13，附禱告']]},
-{id:'together',t:'我們同行',d:'小組可以一起談，一起做。',a:'幾個朋友在樹下圍着餅坐，一人向他們揮手',i:[['ruth-group','新來的人在我們中間過得怎樣？','路得記 2:1-23，附組長指引'],['beatitudes','八福：耶穌說誰有福','馬太福音 5:1-12，附組長指引'],['psalm-62','詩篇 62 篇小組討論','三條討論題，在文章最後']]}];
+{id:'trouble',t:'我正經歷',d:'選一個最接近你現況的處境。',a:'一個人低頭坐在夜裏，同伴拿着杖走近',i:[['ruth-mara','拿娥米說「叫我瑪拉」','路得記 1:19-22，寫給回不去從前的人'],['elijah','信心疲乏的以利亞','列王紀上 19:1-18，附短片'],['psalm-59','夜裏被焦慮圍住','詩篇 59 篇，附短片'],['psalm-61','離開家鄉，在遠處生活','詩篇 61 篇，附短片'],['mark-1','走在曠野裏','馬可福音 1:12-13']]},
+{id:'near',t:'我想親近神',d:'找一段經文，慢慢讀，慢慢禱告。',a:'一個人在亮着燈的帳幕前舉手',i:[['ruth-mara','把苦說給神聽','路得記 1:19-22，附禱告'],['quiet-prayer','怎樣安靜禱告','詩篇 131 篇，附十分鐘練習'],['psalm-61','求你領我','詩篇 61 篇，附短片'],['mark-1','曠野裏的伺候','馬可福音 1:12-13，附禱告']]},
+{id:'together',t:'我們同行',d:'小組可以一起談，一起做。',a:'幾個朋友在樹下圍着餅坐，一人向他們揮手',i:[['ruth-group','新來的人在我們中間過得怎樣？','路得記 2:1-23，附組長指引'],['beatitudes','八福：耶穌說誰有福','馬太福音 5:1-12，附組長指引']]}];
 const reads={
-'psalm-62':{t:'默默等候',r:'詩篇 62 篇',v:'我的心默默無聲，專等候神，我的救恩從他而來。惟獨他是我的磐石，我的拯救；他是我的庇護所，我必不大大動搖。',film:1,s:[
-['口裏祝福，心裏詛咒',['攻擊詩人的人很多，他只有一個。他們商量好要把他從高位上拉下來，見面時說的卻是好話：「口雖祝福，心卻詛咒。」他形容那個被攻擊的人像「歪斜的牆、將倒的壁」，再推一下就會塌。','被熟人在背後中傷過的人，大概認得這種處境。你聽見傳聞，想解釋，又不知道誰已經相信了。']],
-['同一句話，說了兩次',['第 1 節說：「我的心默默無聲，專等候神。」到了第 5 節，這句話變成命令：「我的心哪，你當默默無聲，專等候神。」中間隔着那些攻擊他的人。剛才還安靜的心，現在要由他自己開口叫它安靜。','另一處改動也很小。第 2 節說「我必不大大動搖」，第 6 節說「我必不動搖」，少了「大大」兩個字。']],
-['默默無聲，也傾心吐意',['第 8 節叫百姓「在他面前傾心吐意」。詩人在人面前沒有逐一反駁，在神面前卻甚麼都可以倒出來。','「默默無聲」這個字還有另一種讀法。Mitchell Dahood 認為它可以解作「堅固的城堡」，這樣就和磐石、庇護所、避難所連成一串。大多數譯本仍然譯作安靜等候，和合本修訂本也是。','安靜等候神，和向人隱瞞傷害是兩回事。詩人自己也當面質問攻擊他的人：「要到幾時呢？」如果你正受到欺凌、恐嚇或虐待，請告訴可信的人，並尋求保護。']],
-['放在天平上',['詩人把人放上天平，結果「他們一共比空氣還輕」。地位和財寶也靠不住，所以「若財寶加增，不要放在心上」。','「一共」也包括詩人自己。別人的評語沒有想像中那麼重，我們為自己辯護的話也一樣。']],
-['他聽見的兩件事',['全詩到了最後，詩人才說出神的話：「能力屬乎神」，「慈愛也是屬乎你」。神若只有能力，受傷的人未必敢靠近祂；若只有慈愛，祂未必幫得上忙。詩人兩樣都聽見了，便把各人所做的交給神去報應。']],
-['今天可以做的',['找五分鐘，把手機放在另一個房間。先把那件事告訴神，用自己的話，不必修飾。然後慢慢讀三次第 5 節，安靜坐着。','也可以這樣禱告：「神啊，我很想替自己辯護。你知道他們說了甚麼，也知道我做了甚麼。求你叫我的心安靜下來等候你。阿們。」']]],
-q:['這篇詩之中，哪一個圖像最貼近你現在的處境：磐石、歪斜的牆，還是天平？','第 8 節叫百姓在神面前「傾心吐意」，第 1 節卻說「默默無聲」。這兩件事怎樣可以同時發生？','這星期，我們可以怎樣陪伴組裏一位正在等候的人？'],
-src:['Beth Tanner 論詩篇 62 篇，收於 Nancy deClaissé-Walford、Rolf A. Jacobson、Beth LaNeel Tanner, The Book of Psalms (NICOT)。參考第 1 至 2 節與第 5 至 6 節的比較。','Mitchell Dahood, Psalms II: 51-100 (Anchor Bible)；Marvin E. Tate, Psalms 51-100 (WBC)。以上參考詩篇 62 篇的註釋。','Susan Gillingham, Psalms Through the Centuries, Volume Two (2018)，頁 347-349。']},
 'psalm-59':{t:'夜裏被圍住的時候',r:'詩篇 59 篇',ig:'https://www.instagram.com/dao.insight.pastorgary/reel/Dghg0QIo0op/',v:'他們晚上轉回，叫號如狗，圍城繞行。',s:[
 ['天亮之前',['標題把這篇詩放在大衛逃命的那一夜。掃羅派人守着他的房屋，等天亮就動手。他的妻子米甲說：「你今夜若不逃命，明日就要被殺。」（撒上 19:11）','你的門外未必有人把守。但有些事到了晚上會變大：一句傷人的話，一份還未收到的檢查報告，明天要見的那個人。燈關了，它們就回來。']],
 ['野狗再來一次',['詩人把仇敵比作野狗，晚上回來，繞着城走。牠們的武器是說話：「嘴裏有刀」。','野狗出現了兩次。第 6 節來過，詩人禱告了，第 14 節牠們又來，經文幾乎一樣。你若為同一件事禱告過，第二晚仍然睡不着，這篇詩早已把第二晚寫了進去。']],
@@ -206,7 +197,7 @@ const show=()=>{const k=location.hash.slice(1),r=reads[k];
 if(!r){const was=!read.hidden;read.hidden=true;read.innerHTML='';home.hidden=false;if(was)scrollTo({top:k==='start'?$('start').offsetTop:pos,behavior:'instant'});return}
 if(!home.hidden)pos=scrollY;
 home.hidden=true;read.hidden=false;
-read.innerHTML=`<article><a class="back" href="#start">← 返回同道</a><h1 tabindex="-1">${r.t}</h1><p class="ref">${r.r}</p>${r.v?`<blockquote>${r.v}</blockquote>`:''}${r.film?'<video controls playsinline preload="metadata" poster="img/poster62.jpg" src="psalm62.mp4" aria-label="詩篇 62 篇紙雕短片，中英對照"></video>':''}${r.ig?`<div class="ig"><button class="cover" data-ig="${r.ig.match(/(?:reel|p)\/([\w-]+)/)[1]}" aria-label="載入短片"><img src="img/ig-${r.ig.match(/(?:reel|p)\/([\w-]+)/)[1]}.jpg" alt=""></button><p class="note">按圖載入短片，再按一次播放。影片由 Instagram 提供。<a href="${r.ig}" target="_blank" rel="noopener">在 Instagram 觀看</a></p></div>`:''}${r.s.map(([h,p,l])=>`<h2>${h}</h2>${l?`<ol style="list-style:decimal">${p.map(x=>`<li>${x}</li>`).join('')}</ol>`:p.map(x=>`<p>${x}</p>`).join('')}`).join('')}${r.q?`<h2>小組一起談</h2><ol style="list-style:decimal">${r.q.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}${k.startsWith('q-')?'<h2>還有疑問？</h2><p>可以<a href="https://docs.google.com/forms/d/e/1FAIpQLSekuLXbzAuQcEKHSLEPrewDDs7iZ0yqDt5Kz8OsY7vOUoNd6Q/viewform" target="_blank" rel="noopener">寫給 Pastor Gary</a>。</p>':''}${r.src?`<footer class="src"><h2>參考資料</h2>${r.src.map(x=>`<p>${x}</p>`).join('')}</footer>`:''}</article>`;
+read.innerHTML=`<article><a class="back" href="#start">← 返回同道</a><h1 tabindex="-1">${r.t}</h1><p class="ref">${r.r}</p>${r.v?`<blockquote>${r.v}</blockquote>`:''}${r.ig?`<div class="ig"><button class="cover" data-ig="${r.ig.match(/(?:reel|p)\/([\w-]+)/)[1]}" aria-label="載入短片"><img src="img/ig-${r.ig.match(/(?:reel|p)\/([\w-]+)/)[1]}.jpg" alt=""></button><p class="note">按圖載入短片，再按一次播放。影片由 Instagram 提供。<a href="${r.ig}" target="_blank" rel="noopener">在 Instagram 觀看</a></p></div>`:''}${r.s.map(([h,p,l])=>`<h2>${h}</h2>${l?`<ol style="list-style:decimal">${p.map(x=>`<li>${x}</li>`).join('')}</ol>`:p.map(x=>`<p>${x}</p>`).join('')}`).join('')}${r.q?`<h2>小組一起談</h2><ol style="list-style:decimal">${r.q.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}${k.startsWith('q-')?'<h2>還有疑問？</h2><p>可以<a href="https://docs.google.com/forms/d/e/1FAIpQLSekuLXbzAuQcEKHSLEPrewDDs7iZ0yqDt5Kz8OsY7vOUoNd6Q/viewform" target="_blank" rel="noopener">寫給 Pastor Gary</a>。</p>':''}${r.src?`<footer class="src"><h2>參考資料</h2>${r.src.map(x=>`<p>${x}</p>`).join('')}</footer>`:''}</article>`;
 scrollTo({top:0,behavior:'instant'});read.querySelector('h1').focus({preventScroll:true})};
 read.addEventListener('click',e=>{const b=e.target.closest('[data-ig]');if(!b)return;const box=b.parentNode,f=document.createElement('iframe'),n=box.querySelector('.note');
 f.src=`https://www.instagram.com/reel/${b.dataset.ig}/embed/`;f.title='Instagram 短片';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.height=Math.round(Math.min(400,box.clientWidth)*1.25+209);
