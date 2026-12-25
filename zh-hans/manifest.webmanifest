@@ -1,0 +1,23 @@
+{
+ "name": "同道｜道 InSight",
+ "short_name": "同道",
+ "lang": "zh-Hans",
+ "start_url": "/zh-hans/",
+ "scope": "/zh-hans/",
+ "display": "standalone",
+ "background_color": "#25365a",
+ "theme_color": "#25365a",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "id": "/zh-hans/"
+}
