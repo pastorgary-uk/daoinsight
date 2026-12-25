@@ -78,6 +78,6 @@ article .nx{margin-top:44px}article .nx h2{margin:0 0 10px}.nx .row{border-top:1
 .listen{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;padding:12px 14px;border:1px solid #c9cdd6;border-radius:8px;background:#fff}
 .listen b{font-size:calc(16px*var(--z))}.listen button{min-height:44px;padding:0 16px;border:1px solid var(--night);border-radius:22px;background:#fff;color:var(--night);font-weight:700;font-size:calc(16px*var(--z));touch-action:manipulation}.listen button[aria-pressed=true]{background:var(--night);color:#fff}
 .listen audio{width:100%;height:44px}.listen audio[hidden],.listen .spd[hidden]{display:none}.listen .spd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:calc(15px*var(--z))}
-.listen small{flex-basis:100%;font-size:calc(14px*var(--z));color:var(--soft)}
+.listen small{flex-basis:100%;font-size:calc(14px*var(--z));color:var(--soft)}@media(max-width:430px){html[lang=en] .listen .langs{gap:6px!important}html[lang=en] .listen .langs button{padding:0 9px;font-size:calc(15px*var(--z))}}
 
 .lg{display:flex;justify-content:flex-end;gap:2px;padding:0 max(5vw,12px);background:#1b2947}.lg a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:#fff;font-size:16px;text-decoration:none;border-bottom:3px solid transparent}.lg a[aria-current]{font-weight:700;border-color:#ffd27a}html[lang=en] article h1 span{display:inline}
